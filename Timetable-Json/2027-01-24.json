@@ -1,7 +1,7 @@
 {
-  "UpdateTime": "2026-12-09T08:39:58+08:00",
+  "UpdateTime": "2026-12-11T06:29:50+08:00",
   "UpdateInterval": 14400,
-  "SrcUpdateTime": "2026-12-08T14:14:31+08:00",
+  "SrcUpdateTime": "2026-12-10T17:09:04+08:00",
   "SrcUpdateInterval": -1,
   "TrainDate": "2027-01-24",
   "TrainTimetables": [
@@ -260199,7 +260199,19 @@
         "TripLine": 0,
         "WheelChairFlag": 1,
         "PackageServiceFlag": 0,
-        "DiningFlag": 0,
+        "DiningFlag": 1,
+        "DiningFlagSections": [
+          {
+            "StartSection": {
+              "StartStationID": "1040",
+              "EndStationID": "7000"
+            },
+            "EndSection": {
+              "StartStationID": "6110",
+              "EndStationID": "6000"
+            }
+          }
+        ],
         "BreastFeedFlag": 1,
         "BikeFlag": 0,
         "CarFlag": 0,
@@ -285988,21 +286000,21 @@
         "DiningFlagSections": [
           {
             "StartSection": {
-              "StartStationID": "7000",
-              "EndStationID": "7000"
-            },
-            "EndSection": {
-              "StartStationID": "6110",
-              "EndStationID": "4340"
-            }
-          },
-          {
-            "StartSection": {
               "StartStationID": "1040",
               "EndStationID": "0920"
             },
             "EndSection": {
               "StartStationID": "7190",
+              "EndStationID": "4340"
+            }
+          },
+          {
+            "StartSection": {
+              "StartStationID": "7000",
+              "EndStationID": "7000"
+            },
+            "EndSection": {
+              "StartStationID": "6110",
               "EndStationID": "4340"
             }
           }
@@ -315363,6 +315375,168 @@
           },
           "ArrivalTime": "22:59",
           "DepartureTime": "22:59",
+          "SuspendedFlag": 0
+        }
+      ]
+    },
+    {
+      "TrainInfo": {
+        "TrainNo": "6616",
+        "RouteID": "",
+        "Direction": 0,
+        "TrainTypeID": "1104",
+        "TrainTypeCode": "3",
+        "TrainTypeName": {
+          "Zh_tw": "自強(專開列車)",
+          "En": "Tze-Chiang Express",
+          "Ja": "自強",
+          "Kr": "즈창"
+        },
+        "TripHeadSign": "往宜蘭",
+        "StartingStationID": "1000",
+        "StartingStationName": {
+          "Zh_tw": "臺北",
+          "En": "Taipei",
+          "Ja": "台北",
+          "Kr": "타이베이"
+        },
+        "EndingStationID": "7190",
+        "EndingStationName": {
+          "Zh_tw": "宜蘭",
+          "En": "Yilan",
+          "Ja": "宜蘭",
+          "Kr": "이란"
+        },
+        "OverNightStationID": "",
+        "TripLine": 0,
+        "WheelChairFlag": 0,
+        "PackageServiceFlag": 0,
+        "DiningFlag": 0,
+        "BreastFeedFlag": 1,
+        "BikeFlag": 0,
+        "CarFlag": 0,
+        "DailyFlag": 0,
+        "ExtraTrainFlag": 0,
+        "SuspendedFlag": 0,
+        "ServiceType": 4,
+        "Note": "民國116年1月3、10、17、24日，民國116年2月14、21日行駛。"
+      },
+      "StopTimes": [
+        {
+          "StopSequence": 1,
+          "StationID": "1000",
+          "StationName": {
+            "Zh_tw": "臺北",
+            "En": "Taipei",
+            "Ja": "台北",
+            "Kr": "타이베이"
+          },
+          "ArrivalTime": "19:15",
+          "DepartureTime": "19:20",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 2,
+          "StationID": "0990",
+          "StationName": {
+            "Zh_tw": "松山",
+            "En": "Songshan",
+            "Ja": "松山",
+            "Kr": "송산"
+          },
+          "ArrivalTime": "19:26",
+          "DepartureTime": "19:27",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 3,
+          "StationID": "0980",
+          "StationName": {
+            "Zh_tw": "南港",
+            "En": "Nangang",
+            "Ja": "南港",
+            "Kr": "난강"
+          },
+          "ArrivalTime": "19:30",
+          "DepartureTime": "19:31",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 4,
+          "StationID": "0960",
+          "StationName": {
+            "Zh_tw": "汐止",
+            "En": "Xizhi",
+            "Ja": "汐止",
+            "Kr": "시즈"
+          },
+          "ArrivalTime": "19:37",
+          "DepartureTime": "19:43",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 5,
+          "StationID": "0920",
+          "StationName": {
+            "Zh_tw": "八堵",
+            "En": "Badu",
+            "Ja": "八堵",
+            "Kr": "바두"
+          },
+          "ArrivalTime": "19:52",
+          "DepartureTime": "19:53",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 6,
+          "StationID": "7360",
+          "StationName": {
+            "Zh_tw": "瑞芳",
+            "En": "Ruifang",
+            "Ja": "瑞芳",
+            "Kr": "뤠이팡"
+          },
+          "ArrivalTime": "20:01",
+          "DepartureTime": "20:02",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 7,
+          "StationID": "7310",
+          "StationName": {
+            "Zh_tw": "雙溪",
+            "En": "Shuangxi",
+            "Ja": "双渓",
+            "Kr": "쐉시"
+          },
+          "ArrivalTime": "20:15",
+          "DepartureTime": "20:17",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 8,
+          "StationID": "7290",
+          "StationName": {
+            "Zh_tw": "福隆",
+            "En": "Fulong",
+            "Ja": "福隆",
+            "Kr": "푸롱"
+          },
+          "ArrivalTime": "20:24",
+          "DepartureTime": "20:25",
+          "SuspendedFlag": 0
+        },
+        {
+          "StopSequence": 9,
+          "StationID": "7190",
+          "StationName": {
+            "Zh_tw": "宜蘭",
+            "En": "Yilan",
+            "Ja": "宜蘭",
+            "Kr": "이란"
+          },
+          "ArrivalTime": "20:51",
+          "DepartureTime": "20:51",
           "SuspendedFlag": 0
         }
       ]
