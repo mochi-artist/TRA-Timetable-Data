@@ -1,7 +1,7 @@
 {
-  "UpdateTime": "2026-12-18T03:40:05+08:00",
+  "UpdateTime": "2026-12-19T03:40:16+08:00",
   "UpdateInterval": 14400,
-  "SrcUpdateTime": "2026-12-08T14:05:04+08:00",
+  "SrcUpdateTime": "2026-12-18T15:13:54+08:00",
   "SrcUpdateInterval": -1,
   "TrainDate": "2026-12-27",
   "TrainTimetables": [
@@ -218624,7 +218624,7 @@
         "TripLine": 0,
         "WheelChairFlag": 1,
         "PackageServiceFlag": 0,
-        "DiningFlag": 0,
+        "DiningFlag": 1,
         "BreastFeedFlag": 1,
         "BikeFlag": 0,
         "CarFlag": 0,
