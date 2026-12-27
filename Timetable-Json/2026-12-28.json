@@ -1,7 +1,7 @@
 {
-  "UpdateTime": "2026-12-27T03:40:04+08:00",
+  "UpdateTime": "2026-12-28T03:40:04+08:00",
   "UpdateInterval": 14400,
-  "SrcUpdateTime": "2026-12-26T16:33:49+08:00",
+  "SrcUpdateTime": "2026-12-27T19:54:43+08:00",
   "SrcUpdateInterval": -1,
   "TrainDate": "2026-12-28",
   "TrainTimetables": [
@@ -5773,7 +5773,7 @@
       "TrainInfo": {
         "TrainNo": "111",
         "Direction": 1,
-        "TrainTypeID": "110G",
+        "TrainTypeID": "110K",
         "TrainTypeCode": "11",
         "TrainTypeName": {
           "Zh_tw": "自強(3000)(EMU3000 型電車)",
@@ -5801,7 +5801,7 @@
         "ExtraTrainFlag": 0,
         "SuspendedFlag": 0,
         "ServiceType": 1,
-        "Note": "每日行駛。※12/24-12/28暫停自由座服務，改於乘車當日限量發售無座票。 第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。"
+        "Note": "每日行駛。※12/24-12/28暫停自由座服務，改於乘車當日限量發售無座票。"
       },
       "StopTimes": [
         {
@@ -52627,7 +52627,7 @@
       "TrainInfo": {
         "TrainNo": "132",
         "Direction": 0,
-        "TrainTypeID": "110G",
+        "TrainTypeID": "110K",
         "TrainTypeCode": "11",
         "TrainTypeName": {
           "Zh_tw": "自強(3000)(EMU3000 型電車)",
@@ -52655,7 +52655,7 @@
         "ExtraTrainFlag": 0,
         "SuspendedFlag": 0,
         "ServiceType": 1,
-        "Note": "每日行駛。※12/24-12/28暫停自由座服務，改於乘車當日限量發售無座票。 第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。"
+        "Note": "每日行駛。※12/24-12/28暫停自由座服務，改於乘車當日限量發售無座票。"
       },
       "StopTimes": [
         {
