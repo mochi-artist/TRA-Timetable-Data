@@ -1,7 +1,7 @@
 {
-  "UpdateTime": "2026-12-29T03:40:04+08:00",
+  "UpdateTime": "2026-12-30T03:40:04+08:00",
   "UpdateInterval": 14400,
-  "SrcUpdateTime": "2026-12-28T17:31:52+08:00",
+  "SrcUpdateTime": "2026-12-29T16:07:51+08:00",
   "SrcUpdateInterval": -1,
   "TrainDate": "2026-12-31",
   "TrainTimetables": [
@@ -268639,7 +268639,7 @@
     },
     {
       "TrainInfo": {
-        "TrainNo": "6615",
+        "TrainNo": "6605",
         "Direction": 1,
         "TrainTypeID": "1104",
         "TrainTypeCode": "3",
@@ -268669,7 +268669,7 @@
         "ExtraTrainFlag": 0,
         "SuspendedFlag": 0,
         "ServiceType": 4,
-        "Note": "民國115年11月6、13、20、27日，民國115年12月4、11、18、24、31日行駛。"
+        "Note": "民國115年12月31日行駛。"
       },
       "StopTimes": [
         {
@@ -268679,8 +268679,8 @@
             "Zh_tw": "宜蘭",
             "En": "Yilan"
           },
-          "ArrivalTime": "16:16:00",
-          "DepartureTime": "16:23:00",
+          "ArrivalTime": "15:39:00",
+          "DepartureTime": "15:39:00",
           "SuspendedFlag": 0
         },
         {
@@ -268690,85 +268690,74 @@
             "Zh_tw": "福隆",
             "En": "Fulong"
           },
-          "ArrivalTime": "16:47:00",
-          "DepartureTime": "16:49:00",
+          "ArrivalTime": "16:03:30",
+          "DepartureTime": "16:04:30",
           "SuspendedFlag": 0
         },
         {
           "StopSequence": 3,
-          "StationID": "7310",
-          "StationName": {
-            "Zh_tw": "雙溪",
-            "En": "Shuangxi"
-          },
-          "ArrivalTime": "16:57:00",
-          "DepartureTime": "17:00:00",
-          "SuspendedFlag": 0
-        },
-        {
-          "StopSequence": 4,
           "StationID": "7360",
           "StationName": {
             "Zh_tw": "瑞芳",
             "En": "Ruifang"
           },
-          "ArrivalTime": "17:15:00",
-          "DepartureTime": "17:21:00",
+          "ArrivalTime": "16:24:00",
+          "DepartureTime": "16:25:00",
           "SuspendedFlag": 0
         },
         {
-          "StopSequence": 5,
+          "StopSequence": 4,
           "StationID": "0920",
           "StationName": {
             "Zh_tw": "八堵",
             "En": "Badu"
           },
-          "ArrivalTime": "17:30:00",
-          "DepartureTime": "17:32:00",
+          "ArrivalTime": "16:33:00",
+          "DepartureTime": "16:34:00",
           "SuspendedFlag": 0
         },
         {
-          "StopSequence": 6,
+          "StopSequence": 5,
           "StationID": "0960",
           "StationName": {
             "Zh_tw": "汐止",
             "En": "Xizhi"
           },
-          "ArrivalTime": "17:45:00",
-          "DepartureTime": "17:46:00",
+          "ArrivalTime": "16:45:00",
+          "DepartureTime": "16:46:00",
           "SuspendedFlag": 0
         },
         {
-          "StopSequence": 7,
+          "StopSequence": 6,
           "StationID": "0980",
           "StationName": {
             "Zh_tw": "南港",
             "En": "Nangang"
           },
-          "ArrivalTime": "17:52:30",
-          "DepartureTime": "17:53:30",
+          "ArrivalTime": "16:54:00",
+          "DepartureTime": "16:55:00",
           "SuspendedFlag": 0
         },
         {
-          "StopSequence": 8,
+          "StopSequence": 7,
           "StationID": "0990",
           "StationName": {
             "Zh_tw": "松山",
             "En": "Songshan"
           },
-          "ArrivalTime": "17:57:00",
-          "DepartureTime": "17:58:00",
+          "ArrivalTime": "16:59:00",
+          "DepartureTime": "17:00:00",
           "SuspendedFlag": 0
         },
         {
-          "StopSequence": 9,
+          "StopSequence": 8,
           "StationID": "1000",
           "StationName": {
             "Zh_tw": "臺北",
             "En": "Taipei"
           },
-          "ArrivalTime": "18:05:00",
-          "DepartureTime": "18:08:00",
+          "ArrivalTime": "17:07:00",
+          "DepartureTime": "17:09:00",
           "SuspendedFlag": 0
         }
       ]
